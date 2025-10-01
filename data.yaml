@@ -1,0 +1,5 @@
+names:
+- license_plate
+test: /content/plates_dataset/test/images
+train: /content/plates_dataset/train/images
+val: /content/plates_dataset/valid/images

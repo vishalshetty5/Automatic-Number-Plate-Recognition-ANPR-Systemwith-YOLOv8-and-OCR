@@ -1,0 +1,6 @@
+Metric,Value
+metrics/precision(B),0.9847395308648519
+metrics/recall(B),0.9407385661254806
+metrics/mAP50(B),0.9698253681086034
+metrics/mAP50-95(B),0.7330562561023584
+fitness,0.7330562561023584
